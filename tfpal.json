@@ -1,19 +1,19 @@
 {
-    "version": "0.0.4",
+    "version": "0.0.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/suzuki-shunsuke/tfpal/releases/download/v0.0.4/tfpal_windows_amd64.zip",
+            "url": "https://github.com/suzuki-shunsuke/tfpal/releases/download/v0.0.5/tfpal_windows_amd64.zip",
             "bin": [
                 "tfpal.exe"
             ],
-            "hash": "7a6e933e3ae2beb0716bbd631ed2bc0251194deb81b355f36afb2316be7722ed"
+            "hash": "faaeb400a2913a322853a6e08049dccdf2383256fbf3d8ef1d83bc3eaee73751"
         },
         "arm64": {
-            "url": "https://github.com/suzuki-shunsuke/tfpal/releases/download/v0.0.4/tfpal_windows_arm64.zip",
+            "url": "https://github.com/suzuki-shunsuke/tfpal/releases/download/v0.0.5/tfpal_windows_arm64.zip",
             "bin": [
                 "tfpal.exe"
             ],
-            "hash": "57223f8d4b0364d8be888c373dff336c72808712ce87750a8a0a0fb64a8261b1"
+            "hash": "4cb868738db85a60194e8656a8f9b193923f50cddcf3c4a4c9c869d40964bd64"
         }
     },
     "license": "MIT",
